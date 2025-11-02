@@ -1,0 +1,7 @@
+streamlit==1.31.0
+demucs==4.0.1
+pydub==0.25.1
+numpy==1.24.3
+soundfile==0.12.1
+scipy==1.11.4
+# PyTorch with CUDA support will be installed separately - see install_gpu.bat
