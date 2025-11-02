@@ -139,8 +139,7 @@ mumu/
 ├── app.py                  # Main Streamlit application
 ├── audio_separator.py      # Audio processing logic
 ├── requirements.txt        # Python dependencies
-├── README.md              # This file
-└── plan.md                # Project plan
+└── README.md              # This file
 ```
 
 ## Dependencies
